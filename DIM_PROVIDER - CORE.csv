@@ -1,0 +1,7 @@
+name,type,kind,null?,default,primary key,unique key,check,expression,comment,policy name,privacy domain,write default
+PROVIDER_ID,"NUMBER(38,0)",COLUMN,Y,,N,N,,,,,,
+ORGANIZATION_ID,"NUMBER(38,0)",COLUMN,Y,,N,N,,,,,,
+GENDER,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
+SPECIALITY,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
+STATE,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
+SYNTHEA_CITY,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,

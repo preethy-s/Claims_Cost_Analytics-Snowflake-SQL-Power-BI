@@ -1,0 +1,8 @@
+name,type,kind,null?,default,primary key,unique key,check,expression,comment,policy name,privacy domain,write default
+DATE_KEY,DATE,COLUMN,Y,,N,N,,,,,,
+YEAR_NUM,"NUMBER(4,0)",COLUMN,Y,,N,N,,,,,,
+QUARTER_NUM,"NUMBER(2,0)",COLUMN,Y,,N,N,,,,,,
+MONTH_NUM,"NUMBER(2,0)",COLUMN,Y,,N,N,,,,,,
+MONTH_NAME,VARCHAR(3),COLUMN,Y,,N,N,,,,,,
+DAY_OF_MONTH,"NUMBER(2,0)",COLUMN,Y,,N,N,,,,,,
+DAY_NAME,VARCHAR(3),COLUMN,Y,,N,N,,,,,,

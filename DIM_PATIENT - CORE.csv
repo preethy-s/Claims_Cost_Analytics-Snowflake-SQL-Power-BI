@@ -1,0 +1,11 @@
+name,type,kind,null?,default,primary key,unique key,check,expression,comment,policy name,privacy domain,write default
+PATIENT_ID,"NUMBER(38,0)",COLUMN,Y,,N,N,,,,,,
+BIRTHDATE,DATE,COLUMN,Y,,N,N,,,,,,
+DEATHDATE,DATE,COLUMN,Y,,N,N,,,,,,
+VITAL_STATUS,VARCHAR(8),COLUMN,Y,,N,N,,,,,,
+GENDER,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
+RACE,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
+ETHNICITY,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
+STATE,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
+INCOME,"NUMBER(38,0)",COLUMN,Y,,N,N,,,,,,
+SYNTHEA_CITY,VARCHAR(16777216),COLUMN,Y,,N,N,,,,,,
